@@ -4,19 +4,24 @@ Read [README.md](./README.md) for this repository's purpose and existing develop
 
 ## Claude review billing
 
-For plans, full reviews, corrections and integration checks from either host,
-use a separate official Claude Code CLI process on the designated personal Ultra plan.
-Before each run, check `claude auth status --json` privately in the same clean
-environment. Verify the owner, Claude.ai login, first-party provider, Ultra
-tier and included capacity. A `max` label alone is insufficient.
+For every Claude review, run the official Claude Code CLI directly in a
+separate process on the designated personal Ultra plan. Skip the shared Python
+launcher. This December 17, 2026 instruction supersedes older Claude
+review methods only. All other review requirements still apply.
+
+Before each run, privately check `claude auth status --json` in the same
+clean environment. Verify the owner, Claude.ai login, first-party provider
+and Ultra tier. A `max` label alone is insufficient. Separately check
+[Claude usage](https://claude.ai/settings/usage) for included capacity
+and confirm that paid usage credits are disabled.
 
 Never use API keys, environment files, alternate tokens, key helpers, direct
-SDKs, hosted actions or paid fallback for reviews. If verification fails or
-limits are reached, leave the review pending. Keep credentials and account
-details out of prompts and reports. Major changes still require independent
-Codex and Claude Opus 5.5 reviews. Verify the returned model.
+SDKs, hosted actions or paid fallback for reviews. Keep credentials and
+account details out of prompts and reports. If a check fails or capacity
+is uncertain, leave the review pending. Verify the returned model.
 
-Use included usage only. Verify that paid overages are disabled before reviewing.
+Major changes still require independent Codex and Claude Opus 5.5 reviews
+of the same pinned base and head. Follow the internal review procedure.
 
 ## Required independent review
 
